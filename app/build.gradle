@@ -35,8 +35,8 @@ android {
         applicationId "seamuslowry.daytracker"
         minSdk 33
         targetSdk 37
-        versionCode 90
-        versionName "0.32.30"
+        versionCode 91
+        versionName "0.32.31"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary true
